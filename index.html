@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b18">
+  <meta name="description" content="Understand artificial intelligence through interactive lessons, visual explanations and hands-on AI experiments.">
+  <meta property="og:title" content="HOW AI WORKS — Understand the Intelligence Behind AI">
+  <meta property="og:description" content="Explore the technology, mathematics and science that make artificial intelligence possible.">
+  <meta property="og:type" content="website">
+  <title>HOW AI WORKS — Understand the Intelligence Behind AI</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="progress-track"><div id="readingProgress"></div></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="How AI Works home"><span class="brand-mark">✳</span><span>HOW<span class="brand-light">AI</span>WORKS</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#fundamentals">Learn</a><a href="#how-it-works">How AI Works</a><a href="#chatgpt">Inside ChatGPT</a><a href="#playground">Playground</a><a href="#quiz">Quiz</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchOpen" aria-label="Search lessons" title="Search">⌕</button>
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle light and dark theme" title="Toggle theme">☼</button>
+      <a class="header-cta" href="#fundamentals">Start learning <span>↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <canvas id="networkCanvas" aria-hidden="true"></canvas>
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse-dot"></span> THE INTERACTIVE AI LEARNING EXPERIENCE</div>
+        <h1>UNDERSTAND THE<br><span class="gradient-text">INTELLIGENCE</span><br>BEHIND AI.</h1>
+        <p class="hero-subtitle">Explore the technology, mathematics, and science that make artificial intelligence possible.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#fundamentals">Get started <span>↗</span></a><a class="btn btn-ghost" href="#playground"><span class="play-icon">▶</span> Explore AI</a></div>
+        <div class="hero-proof"><div class="avatar-stack"><span>01</span><span>AI</span><span>∞</span></div><p><strong>Learn by exploring.</strong><br><span>From first principles to real experiments.</span></p></div>
+      </div>
+      <div class="hero-visual" aria-label="Abstract neural network illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="core-glow"></div><div class="core-node">AI</div>
+        <span class="float-label label-data">DATA INPUT <b>01</b></span><span class="float-label label-model">MODEL <b>02</b></span><span class="float-label label-output">OUTPUT <b>03</b></span>
+        <div class="visual-caption"><span class="live-dot"></span> A NETWORK OF CONNECTIONS <span>///</span></div>
+      </div>
+      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 — 10</span></div>
+    </section>
+
+    <section class="intro-strip section-shell">
+      <p>AI IS NOT MAGIC.<br><span>IT'S A SYSTEM YOU CAN UNDERSTAND.</span></p>
+      <div class="strip-stats"><div><strong>10</strong><span>Learning modules</span></div><div><strong>05</strong><span>Hands-on demos</span></div><div><strong>∞</strong><span>Questions to explore</span></div></div>
+    </section>
+
+    <section class="section-shell section-block" id="fundamentals">
+      <div class="section-heading"><div><span class="eyebrow">01 / THE STARTING POINT</span><h2>First, understand<br><span class="gradient-text">the big picture.</span></h2></div><p>Build a clear mental model of AI before diving into the machinery. No coding or maths background needed.</p></div>
+      <div class="topic-grid">
+        <article class="topic-card featured-card"><div class="card-top"><span>FOUNDATION / 01</span><span class="card-symbol">◉</span></div><div class="card-art art-brain">✳</div><h3>What is Artificial Intelligence?</h3><p>AI is software designed to perform tasks that usually require human-like abilities, such as recognizing patterns, understanding language or making predictions.</p><a href="#how-it-works" class="text-link">See how it works ↗</a></article>
+        <article class="topic-card"><div class="card-top"><span>FOUNDATION / 02</span><span class="card-symbol">⌁</span></div><div class="mini-visual bars"><i></i><i></i><i></i><i></i><i></i><i></i></div><h3>A brief history of AI</h3><p>From early rule-based programs to machine learning, deep learning and today's generative models.</p><a href="#future" class="text-link">Explore the timeline ↗</a></article>
+        <article class="topic-card"><div class="card-top"><span>FOUNDATION / 03</span><span class="card-symbol">◎</span></div><div class="mini-visual rings"><i></i><i></i><i></i></div><h3>AI, ML & Deep Learning</h3><p>Understand how these related fields fit together—and why the terms are not interchangeable.</p><a href="#machine-learning" class="text-link">Compare the concepts ↗</a></article>
+      </div>
+      <div class="definition-panel"><div class="definition-icon">i</div><div><span class="eyebrow">A SIMPLE WAY TO THINK ABOUT IT</span><h3>AI learns useful patterns from examples—or follows rules designed by people.</h3><p>For example, a spam filter can learn patterns from thousands of labelled emails, then estimate whether a new message is spam.</p></div></div>
+    </section>
+
+    <section class="dark-section" id="how-it-works"><div class="section-shell section-block">
+      <div class="section-heading"><div><span class="eyebrow">02 / UNDER THE HOOD</span><h2>From raw data<br>to <span class="gradient-text">intelligent output.</span></h2></div><p>Most machine-learning systems follow a repeatable pipeline. Select a stage to see what happens inside it.</p></div>
+      <div class="workflow-layout"><div class="workflow-steps" id="workflowSteps">
+        <button class="workflow-step active" data-step="0"><span>01</span><b>Collect data</b><small>Gather examples</small><i>↗</i></button>
+        <button class="workflow-step" data-step="1"><span>02</span><b>Prepare data</b><small>Clean and organize</small><i>↗</i></button>
+        <button class="workflow-step" data-step="2"><span>03</span><b>Train a model</b><small>Adjust internal settings</small><i>↗</i></button>
+        <button class="workflow-step" data-step="3"><span>04</span><b>Evaluate</b><small>Test on new examples</small><i>↗</i></button>
+        <button class="workflow-step" data-step="4"><span>05</span><b>Make predictions</b><small>Use the trained model</small><i>↗</i></button>
+      </div><div class="workflow-detail"><div class="detail-number" id="workflowNumber">01 / 05</div><div class="pipeline-art" id="pipelineArt"><div class="data-chip">0101</div><div class="pipeline-arrow">→</div><div class="data-chip">1010</div><div class="pipeline-arrow">→</div><div class="data-chip glowing-chip">AI</div></div><h3 id="workflowTitle">Collect useful examples.</h3><p id="workflowText">A model needs examples to learn from. A team might collect pictures labelled “cat” and “dog”, or records of past sales.</p><div class="detail-note"><span>WHY IT MATTERS</span><p id="workflowNote">The examples shape what a model can learn. Missing or biased data can lead to poor results.</p></div></div></div>
+      <div class="concept-row"><div><span class="eyebrow">IMPORTANT DISTINCTION</span><h3>Training is not the same as inference.</h3></div><p><b>Training</b> is when a model adjusts its parameters using examples. <b>Inference</b> is when the trained model uses what it learned to produce an output for new input.</p></div>
+    </div></section>
+
+    <section class="section-shell section-block" id="chatgpt">
+      <div class="section-heading"><div><span class="eyebrow">03 / INSIDE CHATGPT</span><h2>How does AI<br><span class="gradient-text">write a response?</span></h2></div><p>Large language models process text as tokens and generate a response one token at a time, guided by patterns learned during training.</p></div>
+      <div class="chat-explainer"><div class="chat-window"><div class="chat-top"><div class="window-dots"><i></i><i></i><i></i></div><span>LANGUAGE MODEL / DEMO</span><span class="status-pill">SIMULATED</span></div><div class="chat-body"><div class="chat-bubble user-bubble">Why do leaves look green?</div><div class="thinking-line"><span></span><span></span><span></span> Processing language patterns…</div><div class="chat-bubble ai-bubble">Leaves often look green because chlorophyll, a pigment used in photosynthesis, absorbs much of the red and blue light and reflects more green light.</div><div class="token-stream"><span>INPUT</span><b>Why</b><b> do</b><b> leaves</b><b> look</b><b> green</b><span>→ TOKENS</span></div></div></div>
+        <div class="chat-concepts"><article><span>01 / TOKENIZATION</span><h3>Text becomes tokens.</h3><p>A token can be a whole word, part of a word, punctuation or another text unit.</p></article><article><span>02 / EMBEDDINGS</span><h3>Tokens become numbers.</h3><p>Embeddings represent tokens as numerical vectors that capture useful relationships.</p></article><article><span>03 / ATTENTION</span><h3>Context gets connected.</h3><p>Attention helps the model weigh which parts of the input are relevant to each other.</p></article><article><span>04 / GENERATION</span><h3>Predict the next token.</h3><p>The model repeatedly estimates a distribution over possible next tokens and selects one.</p></article></div></div>
+      <div class="warning-note"><span>!</span><p><b>Why can AI hallucinate?</b> A language model generates likely continuations, not guaranteed facts. It can produce fluent statements that are incorrect, so important claims should be checked.</p></div>
+    </section>
+
+    <section class="soft-section" id="machine-learning"><div class="section-shell section-block">
+      <div class="section-heading"><div><span class="eyebrow">04 / MACHINE LEARNING</span><h2>Learning from<br><span class="gradient-text">experience.</span></h2></div><p>Machine learning is a way to build systems that improve at a task by finding patterns in data instead of relying only on hand-written rules.</p></div>
+      <div class="learning-types"><article><div class="type-icon">↗</div><span>01 / WITH ANSWERS</span><h3>Supervised learning</h3><p>Learn from examples that include the correct answer.</p><div class="example-tags"><i>Input: photo</i><i>Label: cat</i></div></article><article><div class="type-icon">◌</div><span>02 / FIND STRUCTURE</span><h3>Unsupervised learning</h3><p>Find groups or patterns in data without provided labels.</p><div class="example-tags"><i>Customer groups</i><i>Patterns</i></div></article><article><div class="type-icon">♜</div><span>03 / LEARN BY TRYING</span><h3>Reinforcement learning</h3><p>Learn actions through feedback such as rewards or penalties.</p><div class="example-tags"><i>Agent</i><i>Reward</i></div></article></div>
+      <div class="accuracy-panel"><div><span class="eyebrow">MODEL EVALUATION</span><h3>Accuracy is useful—but it isn't the whole story.</h3><p>Accuracy is the share of predictions that are correct. For imbalanced datasets, precision, recall and other measures may tell a more useful story.</p></div><div class="metric-ring"><strong>92%</strong><span>EXAMPLE ACCURACY</span></div></div>
+    </div></section>
+
+    <section class="section-shell section-block" id="neural-networks">
+      <div class="section-heading"><div><span class="eyebrow">05 / NEURAL NETWORKS</span><h2>Meet the layers<br><span class="gradient-text">behind the learning.</span></h2></div><p>Neural networks are computing systems made of connected units. They transform input through layers using weights, biases and activation functions.</p></div>
+      <div class="network-lab"><div class="network-stage"><canvas id="neuralCanvas" width="760" height="390" aria-label="Illustration of a neural network with input, hidden and output layers"></canvas><div class="network-labels"><span>INPUT LAYER</span><span>HIDDEN LAYERS</span><span>OUTPUT</span></div></div><div class="network-controls"><div><span class="eyebrow">EXPLORE THE NETWORK</span><h3>Send a signal through.</h3><p>Watch an example signal move through connected neurons. This is a visual simplification of a real network.</p><button class="btn btn-primary" id="runNetwork">▶ Run signal</button></div><div class="network-facts"><p><b>Weights</b><span>Control how strongly a connection influences the next neuron.</span></p><p><b>Biases</b><span>Shift a neuron's activation threshold or output.</span></p><p><b>Backpropagation</b><span>Uses error information to calculate how parameters should change.</span></p></div></div></div>
+    </section>
+
+    <section class="dark-section" id="generative-ai"><div class="section-shell section-block">
+      <div class="section-heading"><div><span class="eyebrow">06 / GENERATIVE AI</span><h2>Machines that<br><span class="gradient-text">create new things.</span></h2></div><p>Generative AI models learn patterns from training data and use those patterns to create new text, images, audio and video.</p></div>
+      <div class="generation-grid"><article><div class="gen-art gen-text"><span>Words → ideas</span><b>Generate<br>language<span class="blink">_</span></b></div><h3>Text generation</h3><p>Language models predict and produce sequences of tokens based on context.</p></article><article><div class="gen-art gen-image"><div class="sun"></div><div class="mountain"></div><span>PIXEL SYNTHESIS</span></div><h3>Image generation</h3><p>Diffusion models commonly learn to reverse a gradual noising process to create images.</p></article><article><div class="gen-art gen-audio"><div class="waveform"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span>♪ SOUND DESIGN</span></div><h3>Audio generation</h3><p>Models can generate speech, music or sound effects from learned audio patterns.</p></article><article><div class="gen-art gen-video"><div class="video-frame">▶</div><span>FRAME 001 — 024</span></div><h3>Video generation</h3><p>Video models generate sequences of frames while learning temporal consistency and motion.</p></article></div>
+      <div class="definition-panel dark-panel"><div class="definition-icon">↗</div><div><span class="eyebrow">DIFFUSION, SIMPLIFIED</span><h3>Learn to turn noise into a meaningful image.</h3><p>During training, a diffusion model learns to remove noise from examples. During generation, it starts with noise and repeatedly denoises it into an image, guided by the prompt and model.</p></div></div>
+    </div></section>
+
+    <section class="section-shell section-block" id="playground">
+      <div class="section-heading"><div><span class="eyebrow">07 / EXPERIMENT, DON'T JUST READ</span><h2>The AI <span class="gradient-text">playground.</span></h2></div><p>Try small, local demonstrations. These are educational simulations—not live AI models—and they work without paid APIs.</p></div>
+      <div class="playground-tabs" role="tablist"><button class="play-tab active" data-tab="tokens" role="tab" aria-selected="true">Token lab</button><button class="play-tab" data-tab="predict" role="tab" aria-selected="false">Next word</button><button class="play-tab" data-tab="train" role="tab" aria-selected="false">Train a model</button><button class="play-tab" data-tab="vision" role="tab" aria-selected="false">Image recognition</button></div>
+      <div class="play-panel active" id="tab-tokens"><div class="play-copy"><span class="eyebrow">EXPERIMENT 01</span><h3>See how text can be split into tokens.</h3><p>Enter a sentence and split it into simple word and punctuation units. Real tokenizers can split words differently.</p><label for="tokenInput">Your text</label><textarea id="tokenInput" rows="3">Artificial intelligence is changing the world!</textarea><div class="play-result" id="tokenResult" aria-live="polite"></div><button class="btn btn-primary" id="tokenizeBtn">Tokenize text ↗</button></div><div class="play-side token-side"><span class="eyebrow">TOKEN VIEW</span><div class="token-demo" id="tokenDemo"><span>Artificial</span><span>intelligence</span><span>is</span><span>changing</span><span>the</span><span>world</span><span>!</span></div><p>Each colored block represents one simplified token.</p></div></div>
+      <div class="play-panel" id="tab-predict"><div class="play-copy"><span class="eyebrow">EXPERIMENT 02</span><h3>Guess the next word.</h3><p>A language model estimates likely continuations from context. This tiny rule-based demo illustrates the idea, not a real model.</p><label for="promptSelect">Choose a sentence starter</label><select id="promptSelect"><option value="The sun rises in the">The sun rises in the…</option><option value="I drink a cup of">I drink a cup of…</option><option value="Birds can">Birds can…</option></select><button class="btn btn-primary" id="predictBtn">Predict next word ↗</button><div class="prediction-result" id="predictionResult" aria-live="polite">Your prediction will appear here.</div></div><div class="play-side"><span class="eyebrow">POSSIBLE CONTINUATIONS</span><div class="probability-list" id="probabilityList"><p><span>Choose a prompt to begin.</span></p></div><small>Illustrative scores only. Real models use learned probability distributions.</small></div></div>
+      <div class="play-panel" id="tab-train"><div class="play-copy"><span class="eyebrow">EXPERIMENT 03</span><h3>Train a tiny pattern learner.</h3><p>Adjust the number of training rounds and watch a made-up error score decrease. This visual is not fitting a real predictive model.</p><label for="trainingRounds">Training rounds: <b id="roundValue">10</b></label><input id="trainingRounds" type="range" min="1" max="50" value="10"><button class="btn btn-primary" id="trainBtn">Run training ↗</button><div class="training-status" id="trainingStatus">Ready to train.</div></div><div class="play-side"><span class="eyebrow">LEARNING CURVE</span><div class="chart-wrap"><canvas id="trainingChart" width="500" height="260" aria-label="Illustrative training error chart"></canvas></div><div class="chart-legend"><span><i></i> Illustrative error</span><b id="errorValue">—</b></div></div></div>
+      <div class="play-panel" id="tab-vision"><div class="play-copy"><span class="eyebrow">EXPERIMENT 04</span><h3>Explore a simple image classifier.</h3><p>Select a sample to see how a toy classifier might return a label and confidence. It does not analyze uploaded images.</p><div class="vision-options"><button data-object="cat" class="vision-choice active">🐈 Cat</button><button data-object="dog" class="vision-choice">🐕 Dog</button><button data-object="car" class="vision-choice">🚗 Car</button><button data-object="tree" class="vision-choice">🌳 Tree</button></div><div class="vision-result" id="visionResult"><span class="vision-emoji">🐈</span><div><b>Cat</b><span>Predicted label · 96% illustrative confidence</span></div></div></div><div class="play-side"><span class="eyebrow">HOW CLASSIFICATION WORKS</span><div class="vision-steps"><p><b>01</b> Input is represented as numbers.</p><p><b>02</b> A trained model processes the input.</p><p><b>03</b> The model scores possible labels.</p><p><b>04</b> A label may be selected from those scores.</p></div></div></div>
+    </section>
+
+    <section class="soft-section" id="real-life"><div class="section-shell section-block">
+      <div class="section-heading"><div><span class="eyebrow">08 / OUT IN THE WORLD</span><h2>AI is already<br><span class="gradient-text">part of everyday life.</span></h2></div><p>AI is a collection of techniques used across many industries. Its role can range from assisting people to automating a narrow task.</p></div>
+      <div class="application-grid"><article><span>01</span><b>✚</b><h3>Healthcare</h3><p>Support medical image analysis, research and workflow prioritization.</p></article><article><span>02</span><b>⌘</b><h3>Education</h3><p>Offer practice, feedback and learning support tailored to a learner.</p></article><article><span>03</span><b>◇</b><h3>Finance</h3><p>Help detect unusual transactions and assess patterns in financial data.</p></article><article><span>04</span><b>▦</b><h3>Business</h3><p>Summarize information, forecast demand and assist customer support.</p></article><article><span>05</span><b>↗</b><h3>Transportation</h3><p>Support route planning, driver assistance and traffic prediction.</p></article><article><span>06</span><b>♫</b><h3>Entertainment</h3><p>Power recommendations, creative tools and game experiences.</p></article><article><span>07</span><b>⚙</b><h3>Robotics</h3><p>Help robots perceive surroundings, plan and control movement.</p></article><article><span>08</span><b>✧</b><h3>Science</h3><p>Help researchers analyze complex data and explore new hypotheses.</p></article></div>
+    </div></section>
+
+    <section class="dark-section" id="future"><div class="section-shell section-block">
+      <div class="section-heading"><div><span class="eyebrow">09 / WHAT COMES NEXT</span><h2>The future is<br><span class="gradient-text">a human question.</span></h2></div><p>AI's impact depends on how people build, deploy, govern and use it. Progress brings opportunities as well as real responsibilities.</p></div>
+      <div class="future-layout"><div class="future-statement"><span class="quote-mark">“</span><h3>The goal isn't simply to build more capable AI. It's to build AI that is useful, reliable and beneficial.</h3><span class="eyebrow">A PRINCIPLE FOR RESPONSIBLE PROGRESS</span></div><div class="future-list"><article><span>OPPORTUNITY / 01</span><h3>New capabilities</h3><p>AI can help people explore ideas, automate repetitive tasks and accelerate research.</p></article><article><span>RISK / 02</span><h3>Errors and misuse</h3><p>Systems can be unreliable, biased, manipulated or used in harmful ways.</p></article><article><span>RESPONSIBILITY / 03</span><h3>Safety and ethics</h3><p>Testing, transparency, privacy protection and human oversight matter.</p></article><article><span>COLLABORATION / 04</span><h3>People stay essential</h3><p>Human judgment, domain knowledge, creativity and accountability remain important.</p></article></div></div>
+    </div></section>
+
+    <section class="section-shell section-block" id="quiz">
+      <div class="section-heading"><div><span class="eyebrow">10 / CHECK YOUR UNDERSTANDING</span><h2>Knowledge, <span class="gradient-text">unlocked.</span></h2></div><p>Test what you've learned. Choose a level, answer the questions and get instant feedback.</p></div>
+      <div class="quiz-shell"><div class="quiz-head"><div><span class="eyebrow">AI KNOWLEDGE CHECK</span><h3 id="quizLevelTitle">Beginner level</h3></div><div class="level-switch"><button class="level-btn active" data-level="beginner">Beginner</button><button class="level-btn" data-level="intermediate">Intermediate</button><button class="level-btn" data-level="advanced">Advanced</button></div></div><div class="quiz-progress"><span id="quizProgressText">QUESTION 1 OF 5</span><div><i id="quizProgressBar"></i></div></div><div id="quizContent"><h3 class="question-text" id="questionText">What does AI stand for?</h3><div class="answer-list" id="answerList"></div><p class="quiz-feedback" id="quizFeedback" aria-live="polite"></p><button class="btn btn-primary" id="nextQuestion" disabled>Next question →</button></div><div class="quiz-result hidden" id="quizResult"><div class="result-medal">✦</div><span class="eyebrow">QUIZ COMPLETE</span><h3 id="finalScore">You scored 0 / 5</h3><p id="scoreMessage">Keep exploring and try again.</p><button class="btn btn-primary" id="restartQuiz">Try again ↗</button></div></div>
+    </section>
+
+    <section class="closing-cta section-shell"><div class="closing-orb"></div><span class="eyebrow">YOUR NEXT DISCOVERY STARTS HERE</span><h2>Curiosity is the<br><span class="gradient-text">best algorithm.</span></h2><p>Keep asking questions. Keep testing ideas. Keep learning how intelligence works.</p><a href="#home" class="btn btn-primary">Back to the beginning ↑</a></section>
+  </main>
+
+  <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">✳</span><span>HOW<span class="brand-light">AI</span>WORKS</span></a><p>Making artificial intelligence easier to understand.</p><div><a href="#fundamentals">Start learning</a><a href="#playground">Playground</a><a href="#quiz">Knowledge quiz</a></div><small>© <span id="year"></span> HOW AI WORKS · Built for curious minds.</small></footer>
+
+  <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+  <div class="search-overlay" id="searchOverlay" aria-hidden="true"><div class="search-box"><button class="search-close" id="searchClose" aria-label="Close search">×</button><span class="eyebrow">SEARCH THE LEARNING LIBRARY</span><label for="siteSearch">What do you want to understand?</label><input id="siteSearch" type="search" placeholder="Try “neural networks” or “tokens”…"><div id="searchResults" class="search-results"></div></div></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
